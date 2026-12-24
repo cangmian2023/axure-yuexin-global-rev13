@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="12px" height="12px" viewBox="53 380  12 12" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 59 380  C 62.36 380  65 382.64  65 386  C 65 389.36  62.36 392  59 392  C 55.64 392  53 389.36  53 386  C 53 382.64  55.64 380  59 380  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+  <path d="M 59 380.5  C 62.08 380.5  64.5 382.92  64.5 386  C 64.5 389.08  62.08 391.5  59 391.5  C 55.92 391.5  53.5 389.08  53.5 386  C 53.5 382.92  55.92 380.5  59 380.5  Z " stroke-width="1" stroke="#797979" fill="none" />
+  <path d="M 59 389  C 57.32 389  56 387.68  56 386  C 56 384.32  57.32 383  59 383  C 60.68 383  62 384.32  62 386  C 62 387.68  60.68 389  59 389  " fill-rule="nonzero" fill="#797979" stroke="none" />
+</svg>
